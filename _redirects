@@ -1,5 +1,0 @@
-# Proxy API requests to backend
-/api/*  http://127.0.0.1:8090/api/:splat  200
-
-# SPA Fallback
-/*  /index.html  200
